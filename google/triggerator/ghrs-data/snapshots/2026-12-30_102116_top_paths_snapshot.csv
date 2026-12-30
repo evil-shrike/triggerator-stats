@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/google/triggerator,5,5
+/google/triggerator/pull/30/checks,4,2
+/google/triggerator/blob/main/CONTRIBUTING.md,2,2
+/google/triggerator/actions,1,1
+/google/triggerator/blob/dependabot/npm_and_yarn/frontend/url-parse-1.5.10/README.md,1,1
+/google/triggerator/blob/main/CHANGELOG.md,1,1
+/google/triggerator/blob/main/README.md,1,1
+/google/triggerator/blob/main/backend/src/app/feed-service.ts,1,1
+/google/triggerator/blob/main/backend/src/app/rule-engine.ts,1,1
+/google/triggerator/blob/main/backend/src/test/config-service.tests.ts,1,1
